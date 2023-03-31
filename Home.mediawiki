@@ -1,0 +1,17 @@
+Welcome to the CO453-22S1A-Application-Programming-22S1A-Armstrong-lawal wiki!
+week 3 images for everything
+
+![image](https://user-images.githubusercontent.com/124911028/229080341-cdc44a43-b230-44d9-9970-250f521fb034.png)
+![image](https://user-images.githubusercontent.com/124911028/229080468-6b090abd-946b-4ffe-9e36-58dea5618930.png)
+![image](https://user-images.githubusercontent.com/124911028/229080576-6d9c726f-05ad-4c70-8453-99151c06b768.png)
+![image](https://user-images.githubusercontent.com/124911028/229080735-644012ba-f67e-4baa-905b-adc1438b9ebc.png)
+![image](https://user-images.githubusercontent.com/124911028/229080857-0de3827c-9c7c-4372-bfc7-47f1b85cc266.png)
+![image](https://user-images.githubusercontent.com/124911028/228902621-3ccfd007-a745-41b3-a4f1-868d54ad1897.png)
+
+
+My improvements extensions and limitations for my code in app 03
+1.Improvement: The CalculateStats() function calculates the mean of the marks, providing a useful statistic for analyzing the data.
+2.Extension: The ConvertToGrade() function could be extended to include additional grading systems, such as a 4.0 GPA scale or a pass/fail system. 
+3.Limitation: The current implementation does not allow for the input of student names, only their marks. This may make it difficult to identify individual students and track their progress over time. 
+4.Improvement: The Run() function provides a menu of options for the user and allows them to interact with the class in a variety of ways.
+5.Extension: The CalculateGradeProfile() function could be extended to include additional information, such as the percentage of students who received each grade or a histogram of the grade distribution.
