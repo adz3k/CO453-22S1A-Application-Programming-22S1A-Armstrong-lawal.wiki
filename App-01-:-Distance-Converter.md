@@ -68,12 +68,19 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 |10560  |Results as expected |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Results as expected|
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 |Results as expected |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 |Results as expected |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Results as expected|
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | Results as expected|
+| 07 | Feet to Feet | feet = 1 | 1 | 1 | Results as expected |
+| 08 | Metres to Metres | metres = 1 | 1 | 1 | Results as expected |
+| 09 | Miles to Miles | miles = 1 | 1 | 1 | Results as expected |
+| 10 | Feet to metres | feet = 20 | 6.096 | 6.096 | Results as expected |
+| 11 | Metres to feet | metres = 10 | 32.80 | 32.80 | Results as expected |
+| 12 | Miles to feet | miles = 3 | 15840 | 15840 | Results as expected |
+
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -84,8 +91,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation the application closes when you finish the getting the output I struggled to find a method that allows the code to give you an option to go back to the menu to start again.
+2. Extension I added an extension that shows that you inputted the wrong input so it prompts you to enter the correct input between 1-3.
+3. Limitation The code handles whole numbers fine, but if someone wants to convert something like 2.5 miles, it might not work well. 
+4. Improvement my program displays full unit names like "Feet" and "Meters," which can be a bit long. Using shorter abbreviations like "ft" and "m" could make things easier to read which in the future I should learn and find a code method to implement this in the future.
+5. Limitation my code can only convert between feet, meters, and miles. in the future I should add options to convert other units like kilometers or yards.
