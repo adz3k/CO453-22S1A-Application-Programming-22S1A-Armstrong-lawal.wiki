@@ -48,6 +48,11 @@ UML: Use Case Diagram
 UML: Class Diagram
 
 
+![image](https://github.com/adz3k/CO453-22S1A-Application-Programming-22S1A-Armstrong-lawal/assets/124911028/b8ee9299-06eb-405b-8ee7-75054abaddce)
+
+
+
+
 Testing
 
 Display stats
