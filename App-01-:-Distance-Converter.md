@@ -57,15 +57,8 @@ This is a screenshot showing when the user inputs an invalid unit or number the 
 ![image](https://github.com/adz3k/CO453-22S1A-Application-Programming-22S1A-Armstrong-lawal/assets/124911028/da5dbfea-4fd1-422e-b5b0-1d9fccc4f411)
 this a screenshot of all the outstanding features working
 
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
-### Valid Black Box
+My Valid Black Box Texting
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 2.0 | 10560 |10560  |Results as expected |
@@ -82,15 +75,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 12 | Miles to feet | miles = 3 | 15840 | 15840 | Results as expected |
 
 
-### Invalid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
-## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
+My Evaluation
 1. Limitation the application closes when you finish the getting the output I struggled to find a method that allows the code to give you an option to go back to the menu to start again.
 2. Extension I added an extension that shows that you inputted the wrong input so it prompts you to enter the correct input between 1-3.
 3. Limitation The code handles whole numbers fine, but if someone wants to convert something like 2.5 miles, it might not work well. 
